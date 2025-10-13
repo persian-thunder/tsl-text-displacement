@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "osc-js": "^2.4.1",
     "three": "^0.180.0"
   },
   "name": "three-displacement-demo",
@@ -16,5 +17,13 @@
   "type": "module",
   "devDependencies": {
     "vite": "^7.1.6"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/persian-thunder/tsl-text-displacement.git"
+  },
+  "bugs": {
+    "url": "https://github.com/persian-thunder/tsl-text-displacement/issues"
+  },
+  "homepage": "https://github.com/persian-thunder/tsl-text-displacement#readme"
 }

@@ -39,6 +39,26 @@ import {
     normalView,
   } from 'three/tsl';
 
+const ws = new WebSocket('ws://localhost:8081');
+
+ws.onopen = function () {
+    console.log('WebSocket connected');
+}
+
+ws.onmessage = function (event) {
+    try {
+        const messageData = JSON.parse(event.data);
+        
+        // Extract the raw value from the OSC message
+        const rawValue = messageData.args[0].value;
+        const roundedValue = Math.round(rawValue * 10000) / 10000;
+        console.log('OSC Value:', roundedValue); // This will log: 60
+        
+        
+    } catch (error) {
+        console.error('Error parsing OSC message:', error);
+    }
+}
 const sizes = {
     width: window.innerWidth,
     height: window.innerHeight
